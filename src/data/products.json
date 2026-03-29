@@ -1,0 +1,1199 @@
+[
+  {
+    "id": 1,
+    "name": "CAMISETA BOXY FIT",
+    "price": 23,
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/ae182b53-45b4-45d9-b1de-7e34b0589dd0.jpg"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "CAMISETA OVERSIZE",
+    "price": 23,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/a9bc8662-118b-433b-8688-7c445e672f82.jpg"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "CAMISETA OVERSIZE",
+    "price": 23,
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/675f759a-4d36-463f-bb29-74a2ba2a0fea.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/391b6187-ce5a-460d-81f7-b7b23971926f.jpg"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "CAMISETA OVERSIZE",
+    "price": 23,
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/069d88c7-ac3f-492b-86b0-f2f4b7b589d2.jpg"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "CAMISETA BOXY FIT",
+    "price": 23,
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/9078c8d8-3e81-4fc5-a20e-87c292925c9d.jpg"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "CAMISETA OVERSIZE",
+    "price": 23,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/6b9f2dde-e13a-4096-84f9-348383aa6799.jpg"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "CAMISETA OVERSIZE",
+    "price": 23,
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/3ede9e9d-4ff3-493a-b730-66ed03a245db.jpg"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "CAMISA BOXY FIT",
+    "price": 25,
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/7a92bb89-a95a-434e-99fa-ba07f8cc06d3.jpg"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "CAMISA BOXY FIT",
+    "price": 25,
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/334de6cc-54ba-45f8-89c6-5d43610ca840.jpg"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "CAMISA BOXY FIT",
+    "price": 25,
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/0640be92-8fa2-465a-89fa-4bb47ffc650f.jpg"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "CAMISETA REGULAR FIT",
+    "price": 17,
+    "sizes": [
+      "M"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/8b7b7d45-cbdc-49ad-aa29-dd89f9bc4583.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/93e94a45-3dc0-4f08-9f9f-aa162f269e6c.jpg"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "CAMISETA REGULAR FIT",
+    "price": 17,
+    "sizes": [
+      "M"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/4757fe0c-8279-4b38-84db-be3b993b3029.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/1d07c69a-d7e2-44b6-9244-ab6edb6dcb07.jpg"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "CAMISETA REGULAR FIT",
+    "price": 17,
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/371390b7-a3c4-4a66-973f-00390c2aa499.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/d4e716c5-6b86-46f0-bf26-55427aa705df.jpg"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "CAMISETA REGULAR FIT",
+    "price": 17,
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/57a4bfd2-214e-4273-8326-b7760e9998ae.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/8d12b7a8-162c-4de1-bef3-b496aae01e98.jpg"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "CAMISETA REGULAR FIT",
+    "price": 17,
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/f9f9e0d5-5efb-45bd-b235-5b7e993729be.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/c2bbb6af-748f-4f64-87f1-699d7952dd89.jpg"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "CAMISETA REGULAR FIT",
+    "price": 17,
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/f7b6c852-af42-4ab7-9d11-850ecda8557b.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/8a690135-281c-41c9-9d1c-34cf3cf99080.jpg"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "CAMISETA BOXY FIT",
+    "price": 23,
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/21abbdbf-eb7a-47e1-94b4-c45b32e78d50.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/211d4fd8-b686-4d55-a0e9-ac0697eebca1.jpg"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "CAMISETA BOXY FIT",
+    "price": 23,
+    "sizes": [
+      "M"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/6227bb9a-68d2-4862-80ea-8680e183ee26.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/714002b3-e7b1-4a7d-97d4-ccd57beaeef7.jpg"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "CAMISETA BOXY FIT",
+    "price": 23,
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/7d42e4ea-2119-4fb7-9c81-b79d362eb701.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/3c668690-ad63-4c99-83d2-1ac42af3def6.jpg"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "CAMISETA BOXY FIT",
+    "price": 23,
+    "sizes": [
+      "S"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/82f60805-bbde-479f-969b-714a5ebbef73.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/b9d4d9d9-3223-4bd2-9913-7f38c88c98fa.jpg"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "CAMISETA BOXY FIT",
+    "price": 23,
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/04afb80d-cf1b-4b5a-80ba-5e524e3ab1cb.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/1e649298-8dda-41f1-a487-19ab078a8591.jpg"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "CAMISETA BOXY FIT",
+    "price": 23,
+    "sizes": [
+      "M"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/d046020b-fce1-4b33-91bc-a08a5ad27fc3.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/4b7982d1-8408-488b-9036-741911fd6eb9.jpg"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "CAMISETA BOXY FIT",
+    "price": 23,
+    "sizes": [
+      "S"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/79213f04-17b3-40bb-ad3a-68f026a89bcb.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/16d95993-f0c2-4a15-b9b3-6dd8704491a6.jpg"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "CAMISETA OVERSIZE",
+    "price": 23,
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/36c04f43-bf5b-48f0-b157-fd44460c5b7e.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/2c12a6ea-b2b7-43d6-877d-def067fd703d.jpg"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "CAMISETA OVERSIZE",
+    "price": 23,
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/f81c890a-6efa-483d-9dba-74ea10e00218.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/ea7d5d1b-2c63-487a-a2cc-838740d7301d.jpg"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "CAMISETA OVERSIZE",
+    "price": 23,
+    "sizes": [
+      "M"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/076617a1-e40d-4e41-982b-c09071016a87.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/cd7d4984-6e0e-4c3e-b676-e8967cdb3b32.jpg"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "CAMISETA OVERSIZE",
+    "price": 23,
+    "sizes": [
+      "M"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/8e519775-8978-4dec-b353-6fde375a5a65.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/3e74307b-8cc9-4983-a5a2-62022c891957.jpg"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "CAMISETA OVERSIZE",
+    "price": 23,
+    "sizes": [
+      "M"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/8bc2c493-4239-4b08-95ca-ff1f9a2f4e8d.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/07e703de-46c7-420e-a6e3-277e9a76b1eb.jpg"
+    ]
+  },
+  {
+    "id": 29,
+    "name": "CAMISETA OVERSIZE",
+    "price": 23,
+    "sizes": [
+      "M"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/8eab1b29-d0ec-403c-9557-3ec07733eae5.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/912294dc-6010-425a-b648-6b4349f7a48a.jpg"
+    ]
+  },
+  {
+    "id": 30,
+    "name": "CAMISETA OVERSIZE",
+    "price": 23,
+    "sizes": [
+      "M"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/c29eb0b9-58a4-48ab-9866-d7a348e17872.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/963cc02e-cff1-4489-a016-03757a6deae5.jpg"
+    ]
+  },
+  {
+    "id": 31,
+    "name": "CAMISETA BOXY FIT",
+    "price": 23,
+    "sizes": [
+      "M"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/9ca3d5ab-aede-4a4d-921d-a8c56719c741.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/e21c1712-9ff1-423d-8ab1-a46b54ef5b46.jpg"
+    ]
+  },
+  {
+    "id": 32,
+    "name": "CAMISETA BOXY FIT",
+    "price": 23,
+    "sizes": [
+      "S"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/111d1eeb-f91a-4b27-8ee6-75cd61c63520.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/568d1fe0-eee6-44de-bf0d-2e8606080233.jpg"
+    ]
+  },
+  {
+    "id": 33,
+    "name": "CAMISETA BOXY FIT",
+    "price": 23,
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/f3329070-a14f-4d6e-9bcd-71878c0785cd.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/5c553a4c-e64d-461f-9e7d-b946590694e5.jpg"
+    ]
+  },
+  {
+    "id": 34,
+    "name": "CAMISETA BOXY FIT",
+    "price": 23,
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/fe3f579d-0a59-48d2-a267-9431cf1188bc.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/967919ac-bf1a-454c-83a3-e7311660f98f.jpg"
+    ]
+  },
+  {
+    "id": 35,
+    "name": "CAMISETA BOXY FIT",
+    "price": 23,
+    "sizes": [
+      "S"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/7d1ea24f-3e85-4461-8c9c-9000105c9a53.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/1bdf4e59-0d90-49be-ab67-ac440fa620f6.jpg"
+    ]
+  },
+  {
+    "id": 36,
+    "name": "CAMISETA BOXY FIT",
+    "price": 23,
+    "sizes": [
+      "S"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/66fd6f06-0416-483f-a34d-7dd2ac0a9d2a.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/f5be81a6-7492-4fe8-9379-a50e27a04109.jpg"
+    ]
+  },
+  {
+    "id": 37,
+    "name": "SUDADERA",
+    "price": 20,
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/ab0d9a13-1c72-4165-b92c-1d0907bc2998.jpg"
+    ]
+  },
+  {
+    "id": 38,
+    "name": "SUDADERA",
+    "price": 20,
+    "sizes": [
+      "S",
+      "L",
+      "XL"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/2b79391a-a115-4bc0-a31e-9ab08cf251a5.jpg"
+    ]
+  },
+  {
+    "id": 39,
+    "name": "SUDADERA",
+    "price": 20,
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/ff01c94c-52de-4a7e-8a89-36358a5f96fd.jpg"
+    ]
+  },
+  {
+    "id": 40,
+    "name": "SUDADERA",
+    "price": 20,
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/52a4ed7e-ed7d-422b-96b0-be65bd22c6a8.jpg"
+    ]
+  },
+  {
+    "id": 41,
+    "name": "SUDADERA BOXY FIT SPIDER-MAN",
+    "price": 15,
+    "sizes": [
+      "XL"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/12552057-59f7-496b-aa2f-2293a125902c.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/274fb56b-e02e-4141-94dc-69de207f03f0.jpg"
+    ]
+  },
+  {
+    "id": 42,
+    "name": "HOODIE BOXY FIT",
+    "price": 25,
+    "sizes": [
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/c561f00e-923d-46e6-9447-33e7b1433e65.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/689ed206-1a9f-4c09-920d-18cc0a55fd99.jpg"
+    ]
+  },
+  {
+    "id": 43,
+    "name": "HOODIE BOXY FIT",
+    "price": 25,
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/9eed1b76-4b90-4d95-adb2-39d40731b882.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/efc77595-3de6-40c5-8d85-838db76ce595.jpg"
+    ]
+  },
+  {
+    "id": 44,
+    "name": "HOODIE BOXY FIT",
+    "price": 25,
+    "sizes": [
+      "M"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/43e5c14c-1d62-440f-9a0f-e1fc8a98b029.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/fc51560d-8d07-4de7-81e8-d4cde160db0b.jpg"
+    ]
+  },
+  {
+    "id": 45,
+    "name": "HOODIE BOXY FIT",
+    "price": 25,
+    "sizes": [
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/b3e7e8ae-e57d-40b7-8aa6-4527bab59967.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/2d460115-d99c-4ee6-8340-b959494fbd53.jpg"
+    ]
+  },
+  {
+    "id": 46,
+    "name": "HOODIE BOXY FIT",
+    "price": 25,
+    "sizes": [
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/9e12387b-2249-4a74-a96b-b9900c87f5f8.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/aeef8864-032d-4aaf-bd58-6b5207f64822.jpg"
+    ]
+  },
+  {
+    "id": 47,
+    "name": "HOODIE BOXY FIT",
+    "price": 25,
+    "sizes": [
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/0564e648-5b91-4dad-804f-a1f17014a021.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/7f6428b0-deb8-4baa-bd44-b7486efce23c.jpg"
+    ]
+  },
+  {
+    "id": 48,
+    "name": "HOODIE BOXY FIT",
+    "price": 25,
+    "sizes": [
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/3a034dc9-5fb3-41e9-b7f3-794bd83b4e37.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/16bc6694-6d1a-424a-9765-76b097cc7b80.jpg"
+    ]
+  },
+  {
+    "id": 49,
+    "name": "HOODIE BOXY FIT",
+    "price": 25,
+    "sizes": [
+      "M"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/e749140a-7e07-4c49-b7da-306dac90ba63.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/844de802-590a-4dce-afc5-89ed32eb67fc.jpg"
+    ]
+  },
+  {
+    "id": 50,
+    "name": "HOODIE BOXY FIT",
+    "price": 25,
+    "sizes": [
+      "S"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/2468449b-b6ce-4ce1-b55d-76e59fdd47b8.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/d9c08900-f1a1-4c6c-b5a2-7d57e67ec22e.jpg"
+    ]
+  },
+  {
+    "id": 51,
+    "name": "HOODIE BOXY FIT",
+    "price": 25,
+    "sizes": [
+      "M"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/c5d1c3ba-8b6c-48b8-be68-fc915135530a.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/5502eed6-ba6e-419d-9809-8f076520866f.jpg"
+    ]
+  },
+  {
+    "id": 52,
+    "name": "HOODIE BOXY FIT",
+    "price": 25,
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/8e7cb277-0667-4cd8-92e0-c3f9590b025d.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/3fa2bb13-af63-4edd-b7fa-fd0f753df2f7.jpg"
+    ]
+  },
+  {
+    "id": 53,
+    "name": "HOODIE BOXY FIT",
+    "price": 25,
+    "sizes": [
+      "S",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/e0801ccd-0679-46cd-8e04-4d3747dc6e87.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/2dfefe55-8800-49a2-a216-fd48048ca893.jpg"
+    ]
+  },
+  {
+    "id": 54,
+    "name": "HOODIE BOXY FIT",
+    "price": 25,
+    "sizes": [
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/44ea791e-d6a8-4891-929f-f9249ccf4956.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/47eaa170-f4da-48eb-bba6-43c9b9a52227.jpg"
+    ]
+  },
+  {
+    "id": 55,
+    "name": "HOODIE BOXY FIT",
+    "price": 25,
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/2c240824-e1e2-4bf4-84ff-71108b56a8ef.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/664de457-7ba5-4f45-aa1d-16c7b690387f.jpg"
+    ]
+  },
+  {
+    "id": 56,
+    "name": "HOODIEBOXY FIT",
+    "price": 25,
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/6b868e19-c1a8-4edc-bdb0-16317b6de2f1.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/12ef27e5-21b6-45f8-bf9f-54c9d6699409.jpg"
+    ]
+  },
+  {
+    "id": 57,
+    "name": "HOODIE BOXY FIT",
+    "price": 25,
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/fdec1bec-adc7-49dc-b209-00f8082923dc.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/9556aa63-6181-4452-b56e-2401a6660b27.jpg"
+    ]
+  },
+  {
+    "id": 58,
+    "name": "HOODIE BOXY FIT",
+    "price": 25,
+    "sizes": [
+      "S"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/4a8ca76d-8d45-442d-8090-0343a4fcc114.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/18282331-1d03-47e7-9a8d-5cd46a2a0b64.jpg"
+    ]
+  },
+  {
+    "id": 59,
+    "name": "HOODIE BOXY FIT",
+    "price": 25,
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/b24a9813-8835-483c-8eb6-6d8832c892ef.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/62a8aa60-cde7-4e7a-be55-d38218035a4a.jpg"
+    ]
+  },
+  {
+    "id": 60,
+    "name": "HOODIE BOXY FIT",
+    "price": 25,
+    "sizes": [
+      "S",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/7c8b22c7-4f0a-46cd-9433-f889ee92c09b.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/071dcb97-75ca-4545-9468-bf0bba25faf1.jpg"
+    ]
+  },
+  {
+    "id": 61,
+    "name": "HOODIE BOXY FIT",
+    "price": 25,
+    "sizes": [
+      "M"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/112705f4-2c34-4326-90f1-be0ce79d4505.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/fa57c237-d796-44c3-ad59-7d6c791c8160.jpg"
+    ]
+  },
+  {
+    "id": 62,
+    "name": "HOODIE BOXY FIT",
+    "price": 25,
+    "sizes": [
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/6a9b4cc9-a127-4106-96d9-9aeae8f46797.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/83936d0f-2765-4fc4-87ba-ec3bcda52c58.jpg"
+    ]
+  },
+  {
+    "id": 63,
+    "name": "HOODIE BOXY FIT",
+    "price": 25,
+    "sizes": [
+      "S"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/6d955e05-27e4-40ca-b7ab-84b0d85ad331.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/fd7549e0-f5f7-4592-a599-00a9fac5089c.jpg"
+    ]
+  },
+  {
+    "id": 64,
+    "name": "HOODIE BOXY FIT",
+    "price": 25,
+    "sizes": [
+      "M"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/6e3b3ad4-ef87-4149-b99b-e5ba01e48456.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/6e9c8c92-4f07-44f6-b44b-ddeebe6b9561.jpg"
+    ]
+  },
+  {
+    "id": 65,
+    "name": "HOODIE BOXY FIT",
+    "price": 25,
+    "sizes": [
+      "M"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/6b3b87b9-360c-481f-a910-a9f790a41c7e.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/80881370-dd13-47cd-b03c-fcb7851caa9c.jpg"
+    ]
+  },
+  {
+    "id": 66,
+    "name": "HOODIE NIKE",
+    "price": 35,
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/01394f0e-fd4c-426b-8ba7-7b78d65fb5ad.jpg"
+    ]
+  },
+  {
+    "id": 67,
+    "name": "HOODIE ZIP BOXY FIT",
+    "price": 28,
+    "sizes": [
+      "M",
+      "XL"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/70517f66-fb7a-4675-996d-a70ce00e4973.jpg"
+    ]
+  },
+  {
+    "id": 68,
+    "name": "HOODIE BOXY FIT",
+    "price": 28,
+    "sizes": [
+      "XL"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/ee8912bf-db3b-4e21-9bdd-a10be19681d3.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/84b43234-9a61-4627-8ae7-24cf52a23c9d.jpg"
+    ]
+  },
+  {
+    "id": 69,
+    "name": "HOODIE BOXY FIT",
+    "price": 28,
+    "sizes": [
+      "M",
+      "XL"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/597ffe04-256d-44e0-bbb1-611f0ae7804c.jpg",
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/591e72d7-754e-4edf-b2b7-13c633b3c420.jpg"
+    ]
+  },
+  {
+    "id": 70,
+    "name": "HOODIE ZIP",
+    "price": 25,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/52a1b5ff-17fa-4287-8227-3a2a93e07f21.jpg"
+    ]
+  },
+  {
+    "id": 71,
+    "name": "HOODIE ZIP",
+    "price": 25,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/5c884a77-4773-4fb9-bc18-f0de34cdd5a9.jpg"
+    ]
+  },
+  {
+    "id": 72,
+    "name": "HOODIE ZIP",
+    "price": 25,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/e77dd2f9-e58e-48d2-a1e9-bf86aea42905.jpg"
+    ]
+  },
+  {
+    "id": 73,
+    "name": "HOODIE ZIP",
+    "price": 25,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/9c53b4f8-ed6d-4143-bb8c-4c52e40c2183.jpg"
+    ]
+  },
+  {
+    "id": 74,
+    "name": "HOODIE ZIP",
+    "price": 25,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/037f432d-224c-4a71-a065-815f8567bb92.jpg"
+    ]
+  },
+  {
+    "id": 75,
+    "name": "HOODIE ZIP",
+    "price": 25,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/cbcce006-a339-483f-b346-b9b96dfd3d34.jpg"
+    ]
+  },
+  {
+    "id": 76,
+    "name": "HOODIE ZIP",
+    "price": 25,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/f28924ec-745c-4e41-b157-50ba5c23d518.jpg"
+    ]
+  },
+  {
+    "id": 77,
+    "name": "HOODIE ZIP",
+    "price": 25,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/6a771397-488d-40f5-b3fe-30d4e8cb4093.jpg"
+    ]
+  },
+  {
+    "id": 78,
+    "name": "HOODIE ZIP",
+    "price": 25,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/086d0ce4-494b-4081-ab51-03c1e67641e6.jpg"
+    ]
+  },
+  {
+    "id": 79,
+    "name": "HOODIE ZIP",
+    "price": 25,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/b307ba69-066a-4305-a91b-6020932a6fc6.jpg"
+    ]
+  },
+  {
+    "id": 80,
+    "name": "HOODIE ZIP",
+    "price": 25,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/b4e814bc-dfcd-4c47-bcac-4ee5573fad1b.jpg"
+    ]
+  },
+  {
+    "id": 81,
+    "name": "HOODIE ZIP",
+    "price": 25,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/cf09ff07-edef-45b5-822b-3ed64b208187.jpg"
+    ]
+  },
+  {
+    "id": 82,
+    "name": "HOODIE ZIP",
+    "price": 25,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/47e205c1-f273-4e32-b92a-42fcba938d39.jpg"
+    ]
+  },
+  {
+    "id": 83,
+    "name": "HOODIE ZIP",
+    "price": 25,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/4b5f92cd-d5af-4c78-92e6-c8e53a442f32.jpg"
+    ]
+  },
+  {
+    "id": 84,
+    "name": "SUDADERA (TELA DE PANA)",
+    "price": 28,
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/54707328-18ef-4662-87fd-a0df957b68e5.jpg"
+    ]
+  },
+  {
+    "id": 85,
+    "name": "SUDADERA (TELA DE PANA)",
+    "price": 28,
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/91fbe412-fadc-40c2-be30-bbdeeb9d3fa5.jpg"
+    ]
+  },
+  {
+    "id": 86,
+    "name": "SUDADERA (TELA DE PANA)",
+    "price": 28,
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/3e2318bd-2179-44a6-91ed-4a3b09ba92d0.jpg"
+    ]
+  },
+  {
+    "id": 87,
+    "name": "SUDADERA (TELA DE PANA)",
+    "price": 28,
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/97a0c005-8e1e-49d9-851f-4f1b583909ba.jpg"
+    ]
+  },
+  {
+    "id": 88,
+    "name": "HOODIE ZIP",
+    "price": 28,
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/fde3b102-1caa-4c62-9662-ec071d52d444.jpg"
+    ]
+  },
+  {
+    "id": 89,
+    "name": "HOODIE ZIP BOXY FIT",
+    "price": 28,
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/5a84e749-ef7a-4d0c-8ec4-676ec2107e3e.jpg"
+    ]
+  },
+  {
+    "id": 90,
+    "name": "HOODIE ZIP BOXY FIT",
+    "price": 28,
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/25261c71-ffa4-4941-8c42-feb538911039.jpg"
+    ]
+  },
+  {
+    "id": 91,
+    "name": "HOODIE BOXY FIT",
+    "price": 28,
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/66658dd9-ceb5-438c-88f2-8ad9e8846e64.jpg"
+    ]
+  },
+  {
+    "id": 92,
+    "name": "HOODIE BOXY FIT",
+    "price": 28,
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/939e3202-db57-4470-a939-95658097eba6.jpg"
+    ]
+  },
+  {
+    "id": 93,
+    "name": "HOODIE ZIP BOXY FIT",
+    "price": 28,
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/fa4e9175-c9a9-45b0-82ce-4f6742476eb4.jpg"
+    ]
+  },
+  {
+    "id": 94,
+    "name": "HOODIE ZIP BOXY FIT",
+    "price": 28,
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "images": [
+      "https://uploads.marea.menu/Products-Images/lNsu8KALOecvrosds6jRmaQ5Qen1/ee7b0b77-5c19-411e-be25-813e90b8719a.jpg"
+    ]
+  }
+]
